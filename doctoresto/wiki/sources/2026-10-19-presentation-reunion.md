@@ -6,6 +6,7 @@ created: 2026-11-20
 updated: 2026-11-20
 importance: 3
 drive_id: 1So5PN1799gLGqV5n9pX9kxCKfmK-Lb43
+drive_ids_annexes: [1mdA5XzsPboJuV0yTHe8ILsvigdmtxTx9]
 summary: Diapos du 19/10 : premier rétroplanning (société en septembre 2027), capital 5/5/45/45, pôles de responsabilité, ébauche du prévisionnel (panier de 350 €, commission de 10 %).
 ---
 # Présentation - réunion des associés du 19/10/2026

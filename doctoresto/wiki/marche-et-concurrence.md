@@ -3,7 +3,7 @@ title: Marché et concurrence
 type: concept
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-06
 review_by: 2027-11-20
 importance: 4
 sources: ["[[2026-10-13-cadrage-doctoresto]]", "[[2026-10-26-odj-reunion]]", "[[2026-11-15-feuille-de-route-ia]]"]
@@ -37,3 +37,6 @@ Petite intervention (un tiroir) : 90 € affichés ; artisan trouvé en 3 min en
 Ajoutés par la veille quotidienne (`wiki/veille/`) quand un fait durable apparaît. Format : `- AAAA-MM-JJ : fait (source)`.
 - 2026-11-20 : MesDépanneurs.fr rejoint un énergéticien, opération du 2026-07-31 (CFNews).
 - 2026-11-20 : pas de plateforme claire de dépannage d'urgence CHR à la demande en France ([[2026-11-20]]).
+- 2026-12-06 : défaillances en restauration +7,3 % sur 12 mois à fin octobre 2026 (traditionnelle 3 856, rapide 3 565) (Vinetur, [[2026-12-06]]).
+- 2026-12-06 : précompte URSSAF des cotisations des micro-entrepreneurs par les plateformes obligatoire au 2027-01-01 (Service-public, [[2026-12-06]]).
+- 2026-12-06 : formation fluides frigorigènes obligatoire pour les opérateurs avant le 2027-03-12, attestations limitées à 7 ans (DREAL, [[2026-12-06]]).

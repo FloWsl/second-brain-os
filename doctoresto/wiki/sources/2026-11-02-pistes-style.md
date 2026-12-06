@@ -6,6 +6,7 @@ created: 2026-11-20
 updated: 2026-11-20
 importance: 3
 drive_id: 1D4etOowA2_RHSfrV5VRTlgt05GY3Hu_V
+drive_ids_annexes: [14q5aTz91NH8VfvKw5k90SbJ0kvEKdw7X3X0oUyYzW7Q]
 summary: 6 pistes de couleurs et typographies (Atelier, Signal, Fournil, Nocturne, Express, Gyrophare), toutes avec « Four en panne ? On arrive. » et un forfait de 80 € ; le doc « visuel app » renvoie au prototype de Léa sur claude.ai.
 ---
 # Pistes de style et visuels de l'appli

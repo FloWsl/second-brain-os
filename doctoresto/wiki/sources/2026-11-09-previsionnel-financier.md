@@ -6,6 +6,7 @@ created: 2026-11-20
 updated: 2026-11-20
 importance: 3
 drive_id: 1IXBol3BfXb34J8cpY3rrlpV6VWVTIMFIxSlDujP3g-0
+drive_ids_annexes: [1rV5lqa5YBqW2r8-y-TYgYyClSDJLD3VR]
 summary: Commission de 10 % sur un panier de 350 € HT (35 €) ; 2027 : 94 500 € de CA et 50 000 € de résultat ; 2028 : 1,1 M€ de CA et 834 500 € de résultat. Le calcul du CA trimestriel semble ne compter qu'un mois sur trois (à vérifier).
 ---
 # Prévisionnel financier - App Dépannage CHRD

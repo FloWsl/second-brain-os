@@ -6,6 +6,7 @@ created: 2026-11-20
 updated: 2026-11-21
 importance: 3
 drive_id: 1lj9FzIe1w1m_i0UU5hMnUSyhmj9JvKnP
+drive_ids_annexes: [1LfmBa02VrUC2D-oODk__nJJdF_Rw9upQ, 1T2nXuTUDkoZ6dleQmSzoMoGzYsZwDinb, 19s3s0C3vOccaKxhPd5okTwcCCKBrKLsb, 1PPvqtzs2SdUh6XiihKNaNIW6Z4gHdjJn]
 summary: CDC V1 de Jess : 14 écrans client et 11 écrans technicien, forfait de 110 € (déplacement, diagnostic, 45 min), devis au-delà, validation des techniciens par un EXPERT, MVP iOS et Android.
 ---
 # Cahier des charges V1 (diapos)

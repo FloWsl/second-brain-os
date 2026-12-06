@@ -6,6 +6,7 @@ created: 2026-11-20
 updated: 2026-11-20
 importance: 3
 drive_id: 1Q7aLvWi_rTimQszrtA5saDTyCpai0UWbxWo3coG0KKo
+drive_ids_annexes: [1CZUlFf6rKo3izMb2fxoO2PqPGJu0H7d1R8fdR1HbAvM, 1oIQGxIb0YJ4svVDCwbVoDxblnY4c16Al, 1dMC5jSwb8uz5DTtaGkKe0mZ2wElY9wc_]
 summary: Étapes pour le nom : aucune marque ni entreprise « doctoresto » sur data.inpi.fr et TMview (captures du 9/11) ; dépôt INPI 190 € + 40 € par classe (9, 42, 37) ; e-Soleau 15 € avant le Sirha ; risque principal : Doctolib.
 ---
 # Récap nom et dépôt INPI

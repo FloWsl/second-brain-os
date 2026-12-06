@@ -6,6 +6,7 @@ created: 2026-11-20
 updated: 2026-11-20
 importance: 3
 drive_id: 1l2PiOZWCgCWzWPgqTJfG24B0FErwKOQxZpjrXjBAl8s
+drive_ids_annexes: [1TbUdDTnTvqJkXPQrzy8UC4gKL7D6FN9EFnRd3fIUSK8, 1Xm12U7tTj0_qHibEBW6J02-Ui6ELwQmAx2jkuoZ-atA, 1ZywKs12D7-G5yQhmIEZ7mSlsOJD000bEb7Bb_7A3Z_E, 1rTBn7VYHOUqiFDUylyMuQKawLcYnpjU2fH9IAd_ynmU]
 summary: Seule marque documentée : fours Rational (9 pièces, prix moyen de 173 € HT, joint de porte n°1) et sauteuses iVario/VCC (12 pièces, de 152 à 233 € HT en moyenne) ; pannes les plus fréquentes et codes d'erreur.
 ---
 # Pannes et pièces Rational (fours et sauteuses)

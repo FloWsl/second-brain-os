@@ -6,6 +6,7 @@ created: 2026-11-20
 updated: 2026-11-20
 importance: 3
 drive_id: 1uGQGqGesYt_lT_RDlEA-13KXsh9sshbL
+drive_ids_annexes: [194O1UJ0oSPz1vMPR_lmAyQKXUyHb9op4]
 summary: Diapos du 2/11 : rétroplanning mis à jour (société créée en avril 2027 avec la bêta), pôles (Léa com, Flo dev, Jess machines, Lancelot artisans), capital 10/15/37,5/37,5 à valider, pacte à signer.
 ---
 # Présentation - réunion des associés du 02/11/2026

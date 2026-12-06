@@ -1,5 +1,5 @@
 # hot.md (rewritten daily by brain-daily, max 500 words)
-Updated 2026-11-21.
+Updated 2026-12-06 (veille ; Drive inchangé depuis le 2026-11-20).
 
 ## Priorities
 - **Florian : chiffrer le temps et le coût de la bêta et faire une proposition** (depuis le 26/10 ; Jess en a besoin pour le prévisionnel). Première piste de stack et estimation posées le 2026-11-21 ([[stack-technique]]) ; restent le chiffrage final et un rétroplanning. Aussi : déposer les recherches visuelles dans le Drive, envoyer les estimations de coûts à Jess. → [[app-beta]], [[brief-prd]]
@@ -16,6 +16,7 @@ Updated 2026-11-21.
 - Validation terrain : aucun entretien restaurateur documenté ; questionnaire prêt.
 - Alicia : retour attendu sur un format hors capital.
 - Prochaine réunion : à définir.
+- Veille du 2026-12-06 : précompte URSSAF des micro-entrepreneurs par les plateformes obligatoire au 2027-01-01 (à faire vérifier avec DAC7 et TVA) ; formation fluides frigorigènes obligatoire avant le 2027-03-12 ; espace Sirha Start Up à étudier. → [[2026-12-06]]
 
 ## Decisions this week
 - 2026-11-21 : process de Lancelot = référence produit ; la discussion du 9/11 prime là où ils se contredisent (paiement, reversement, pièces, stock) ; forfait de 129 € HT conservé pour le déplacement et la 1re heure. → [[decisions]]
