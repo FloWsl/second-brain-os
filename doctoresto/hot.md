@@ -3,7 +3,7 @@ Updated 2026-12-07 (veille : PRD Tuyos et 24 questions d'équipe déposés sur l
 
 ## Priorities
 - **L'appli s'appelle Tuyos (ex-DoctoResto)** depuis le PRD de Florian du 2026-12-06 : applis natives client et technicien, démo Sirha prête le 2027-01-18, dev terminé le 2027-02-28. **Réunion d'équipe à caler pour trancher Q1-Q24** (priorités : 3 marques de la bêta, taux horaire, tarifs contractuels, marge). → [[2026-12-06-prd-tuyos]], [[2026-12-06-questions-equipe]]
-- **Florian : chiffrer le temps et le coût de la bêta et faire une proposition** (depuis le 26/10 ; Jess en a besoin pour le prévisionnel). Première piste de stack et estimation posées le 2026-11-21 ([[stack-technique]]) ; restent le chiffrage final et un rétroplanning. Aussi : déposer les recherches visuelles dans le Drive, envoyer les estimations de coûts à Jess. → [[app-beta]], [[brief-prd]]
+- **Florian : chiffrer le temps et le coût de la bêta et faire une proposition**. Première piste de stack et estimation posées le 2026-11-21 ([[stack-technique]]) ; restent le chiffrage final et un rétroplanning. Aussi : déposer les recherches visuelles dans le Drive, envoyer les estimations de coûts à Jess. → [[app-beta]], [[brief-prd]]
 - Prévisionnel à valider en nov.-déc. (Jess) et à refaire sur le modèle à marge ; CA trimestriel sur un seul mois, nombre de clients différent entre sheet et diapos. → [[2026-11-09-previsionnel-financier]]
 - Sirha Lyon, 21-25 janvier 2027 : budget (~1 500 € pour une table avec les fabricants), qui avance les frais, e-Soleau avant le salon, au moins un visuel côté technicien. → [[sirha-2027]]
 - Créer WRLJ SAS avant avril 2027. → [[creation-societe]]
