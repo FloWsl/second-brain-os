@@ -3,7 +3,7 @@ title: Appli Doctoresto - version bêta
 type: project
 status: active
 created: 2026-11-20
-updated: 2026-11-21
+updated: 2026-12-07
 review_by: 2026-12-20
 importance: 5
 sources: ["[[2026-11-02-cahier-des-charges]]", "[[2026-11-09-cr-reunion]]", "[[2026-11-09-notes-granola-reunion]]", "[[2026-10-26-cr-reunion]]", "[[2026-11-09-process-operationnel]]", "[[2026-11-09-indicateurs-suivi]]", "[[2026-11-09-cout-geolocalisation]]", "[[2026-11-02-maquette-ecrans-v6]]"]
@@ -38,9 +38,12 @@ Délai d'arrivée, réparation au premier passage, note moyenne (CDC) ; seuils c
 
 ## Questions ouvertes (CDC)
 Panne non réparable (forfait dû ?), aucun technicien disponible (délai de libération de l'empreinte, délai maximum ?), client en cas de retard de pièce, machine non listée, litiges (dont technicien absent après commande de pièce), RGPD, statut et RC pro des artisans. Montants du modèle à marge : taux horaire des heures suivantes, tarifs contractuels, règle de marge.
-Technique : **première piste (2026-11-21) : Expo + Convex (ou Supabase) + Stripe**, client en web app, MVP d'un mois découpé → [[stack-technique]]. Pas encore définitif ; no-code (Bubble, Sharetribe) écarté.
+Technique : **première piste (2026-11-21) : Expo + Convex (ou Supabase) + Stripe**, client et technicien en applis natives (PRD du 2026-12-06, web app écartée) → [[stack-technique]]. Pas encore définitif ; no-code (Bubble, Sharetribe) écarté.
+
+**PRD Tuyos (2026-12-06)** → [[2026-12-06-prd-tuyos]] ; 24 questions d'équipe → [[2026-12-06-questions-equipe]]. Jalons : démo Sirha prête le 2027-01-18, dev terminé le 2027-02-28.
 
 ## History
+- Avant le 2026-12-06 : client en web app, MVP d'un mois découpé.
 - Cadrage (2026-10-13) : équipements de boulangerie (four, pétrin, diviseuse, froid), affectation manuelle, mode hors-ligne. Le CDC du 2/11 a élargi la cible à la cuisine pro (fours mixtes, laverie, café, froid, robots).
 - Maquette v6 (2026-11-02) : forfait de 80 €, démo à Nice, suivi en direct. Remplacé par le CDC : forfait de 110 €, pas de suivi en temps réel dans la bêta.
 - CDC V1 (2026-11-02) : forfait de 110 € avec 45 min, compteur démarré à l'arrivée, devis saisi par le technicien, alerte ouverte. Remplacé le 2026-11-21 par le process de Lancelot.

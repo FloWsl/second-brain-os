@@ -3,7 +3,7 @@ title: Récap nom et dépôt INPI
 type: source
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 importance: 3
 drive_id: 1Q7aLvWi_rTimQszrtA5saDTyCpai0UWbxWo3coG0KKo
 drive_ids_annexes: [1CZUlFf6rKo3izMb2fxoO2PqPGJu0H7d1R8fdR1HbAvM, 1oIQGxIb0YJ4svVDCwbVoDxblnY4c16Al, 1dMC5jSwb8uz5DTtaGkKe0mZ2wElY9wc_]
@@ -21,4 +21,5 @@ Importée le 2026-11-20.
 - e-Soleau : cahier des charges, maquettes, concept ; date certaine, ne protège pas l'idée.
 - Vérifier aussi le domaine et @doctoresto sur Instagram.
 - Doc « RECHERCHE DE NOMS » (2026-11-16) : pistes en vrac pour « Doc Resto » : prénom, outils, superhéros, Presto.
+- **2026-12-06 : nom changé en « Tuyos »** (PRD de Florian, [[2026-12-06-prd-tuyos]]). Les vérifications ci-dessus sont à refaire pour Tuyos.
 → [[creation-societe]]

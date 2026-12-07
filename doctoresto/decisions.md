@@ -3,11 +3,22 @@ title: Decisions
 type: decision
 status: active
 created: 2026-11-20
-updated: 2026-11-21
+updated: 2026-12-07
 summary: Dated decisions with their reason, newest first.
 ---
 # Decisions
 Format: `## YYYY-MM-DD <decision>` then `Why:` and `Replaces:` if any.
+
+## 2026-12-06 L'appli s'appelle Tuyos (ex-DoctoResto) (Florian, PRD du 2026-12-06)
+Why: DoctoResto jugé trop proche de Doctolib à la réunion du 9/11 ([[2026-11-09-recap-nom-inpi]]) ; le PRD ([[2026-12-06-prd-tuyos]]) acte le changement de nom le 2026-12-06. Vote de l'équipe non tracé dans le Drive ; vérifications INPI, TMview, domaine, réseaux et e-Soleau encore à faire avant le Sirha.
+Replaces: nom de travail DoctoResto.
+
+## 2026-12-06 Applis natives pour le restaurateur et le technicien ; web app client et déclaration sans compte écartées (Florian, PRD)
+Why: la bêta est « un vrai MVP » avec connexion obligatoire (invitation, carte enregistrée, empreinte, carnet de santé, QR) ; deux applis natives distinctes (hypothèse à confirmer en architecture) + back-office web. [[2026-12-06-prd-tuyos]], [[stack-technique]]
+Replaces: client en web app et déclaration sans compte (piste du 2026-11-21).
+
+## 2026-12-06 Jalons : démo Sirha prête le 2027-01-18, développement terminé le 2027-02-28 (Florian, PRD)
+Why: Florian sera peu disponible en mars et avril ; mars = essais réels opérés par un associé, avril = bêta fermée (100 établissements, ~30 techniciens). L'estimation du temps de développement est mise de côté et reprise en architecture. [[2026-12-06-prd-tuyos]]
 
 ## 2026-11-21 La discussion du 9/11 prime sur le process de Lancelot là où ils se contredisent (Florian, responsable dev)
 Why: décision de Florian ; la discussion du 9/11 ([[2026-11-09-notes-granola-reunion]]) simplifie la bêta (pas de stock, pas de commande ni de planning côté plateforme, pas d'avance de trésorerie sur les pièces) et colle au fonctionnement réel des entreprises de maintenance (le bureau intègre la pose dans la tournée). Le process reste la référence pour le reste (qualification, dispatch, prix calculé par la plateforme, marge, responsabilités, clôture, SAV). **À présenter à l'équipe.**

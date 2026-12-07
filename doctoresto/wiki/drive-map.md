@@ -3,7 +3,7 @@ title: Carte du Drive DOCTO RESTO
 type: concept
 status: active
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-07
 review_by: 2027-11-20
 importance: 3
 summary: Arborescence complète du Drive partagé « DOCTO RESTO » au 2026-11-20 (ids des dossiers, fichiers et fiche source de chacun) ; sert à la synchro quotidienne.
@@ -19,7 +19,7 @@ Racine : `11_hvdzAeXYDdBmMBmcilxuZyMmzlmKRg`. Lister un dossier avec `parentId =
   - DESIGN MARQUE `1jaJdgqHn8AFOnMNiIZQChonNLBECtdJG` : vide
 - **DEVELOPPEMENT** `1-lWeHBFXp4Ql_i1PBY1NsANWkjeZDGxq`
   - CAHIER DES CHARGES `1jQQ_UCIHIWGjSV0cSDVUzRFYT9j-52pQ` : sheet Pannes Rational → [[2026-11-01-pannes-rational]] · coûts de la géolocalisation → [[2026-11-09-cout-geolocalisation]]
-    - CDC / Visuel `1b30g95fjV4xefzMKCJ-UreiQsfDHIyYl` : CDC pptx et 4 photos des pages → [[2026-11-02-cahier-des-charges]]
+    - CDC / Visuel `1b30g95fjV4xefzMKCJ-UreiQsfDHIyYl` : CDC pptx et 4 photos des pages → [[2026-11-02-cahier-des-charges]] · « PRD : Tuyos » (2026-12-06) → [[2026-12-06-prd-tuyos]] · « Questions à trancher en équipe » (2026-12-06) → [[2026-12-06-questions-equipe]]
     - Synthèse process `13QMqnEMUBusCouea6GTNvJOAaoJ3Hswl` → [[2026-11-09-process-operationnel]]
     - Indicateurs de performance `1S7HfWUZgtapt79ik8atqW0Za1ujtkt3E` → [[2026-11-09-indicateurs-suivi]]
   - FEUILLE DE ROUTE `1AqeiRWNZRdkeCM02_kKgp-8HXnp-Of1J` : DoctoResto.pdf → [[2026-11-15-feuille-de-route-ia]]

@@ -3,11 +3,11 @@ title: Stack technique de la bêta - première piste
 type: project
 status: draft
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-07
 review_by: 2026-12-05
 importance: 5
 sources: ["[[2026-11-09-notes-granola-reunion]]", "[[app-beta]]", "[[brief-prd]]", "[[2026-11-09-process-operationnel]]", "[[2026-11-15-feuille-de-route-ia]]", "[[me]]"]
-summary: Première piste de réflexion (Florian, 2026-11-21) - Expo + Convex + Stripe, client en web app, technicien en app, back-office web ; MVP d'un mois découpé ; flux d'argent en charges et transferts séparés (Stripe Connect : empreinte, 1re heure à l'arrivée, devis payé à sa validation, relevé mensuel) ; 5 principes d'architecture pour passer à l'échelle ; Convex ou Supabase selon la maîtrise de Convex ; questions ouvertes.
+summary: Première piste de réflexion (Florian, 2026-11-21) - Expo + Convex + Stripe, client et technicien en applis natives (depuis le 2026-12-06), back-office web ; MVP d'un mois découpé ; flux d'argent en charges et transferts séparés (Stripe Connect : empreinte, 1re heure à l'arrivée, devis payé à sa validation, relevé mensuel) ; 5 principes d'architecture pour passer à l'échelle ; Convex ou Supabase selon la maîtrise de Convex ; questions ouvertes.
 ---
 # Stack technique de la bêta — première piste (2026-11-21)
 **Statut : piste de réflexion validée par Florian le 2026-11-21, pas une décision définitive.** À confirmer après les questions ouvertes ci-dessous et le chiffrage. Contexte produit : [[app-beta]], [[brief-prd]] (process de Lancelot = référence).
@@ -25,7 +25,7 @@ summary: Première piste de réflexion (Florian, 2026-11-21) - Expo + Convex + S
 Coûts récurrents en bêta : Convex, EAS et Clerk gratuits au début ; Apple Developer 99 €/an ; Google Play 25 € une fois ; frais Stripe (voir « Coûts Stripe » ci-dessous : ~1,5 % + 0,25 € par paiement carte, Connect 2 € par technicien actif et par mois + 0,10 € + 0,25 % par virement). Tient dans les 3 500 € du prévisionnel tant que le dev est fait par Florian.
 
 ## Répartition par canal
-- **Client : web app** (lien, magnet QR, Apple Pay dans le navigateur), pas de store en V1 : cohérent avec « panne → commande en moins de 2 minutes » et « déclarer sans compte ». ⚠️ Écart avec le CDC (apps natives iOS et Android) : à présenter à l'équipe.
+- **Client : appli native iOS et Android** (PRD du 2026-12-06, [[2026-12-06-prd-tuyos]]) : connexion obligatoire, invitation, carte enregistrée ; deux applis distinctes client et technicien (hypothèse à confirmer en architecture). Web app client et déclaration sans compte écartées le 2026-12-06.
 - **Technicien : app** Expo (notifications, photos, géolocalisation). Publication sur les stores à lancer dès la semaine 1 (1 à 2 semaines de risque : validation Apple, compte de démo), sinon web le premier mois.
 - **Back-office : web**, dans la même app Expo derrière un rôle admin (ou Next.js à part, à trancher). C'est le poste le plus lourd (~30 à 40 % des heures).
 
@@ -116,3 +116,6 @@ Ordre de grandeur : ~1,6 % côté encaissement, plus ~0,3 % et 2 € par technic
 - Sharetribe : surtout web, modèle de transaction mal adapté au prix calculé après diagnostic et aux passages multiples.
 - Bubble : workflow complexe pénible, code non exportable (contraire à la cession du code), coûts qui montent.
 - Estimations du doc IA (no-code 3-6 semaines, 0-3 500 €) : supposaient une marketplace simple, sous-estiment le process de Lancelot. [[2026-11-15-feuille-de-route-ia]]
+
+## History
+- Jusqu'au 2026-12-06 : client en web app (lien, magnet QR, Apple Pay dans le navigateur), pas de store en V1, déclaration sans compte (écart avec le CDC qui prévoyait des applis natives).

@@ -3,7 +3,7 @@ title: Brief projet et PRD - appli DoctoResto (bêta avril 2027)
 type: project
 status: draft
 created: 2026-11-20
-updated: 2026-11-21
+updated: 2026-12-07
 review_by: 2026-12-20
 importance: 5
 sources: ["[[business]]", "[[icp]]", "[[offer]]", "[[me]]", "[[app-beta]]", "[[decisions]]", "[[2026-10-13-cadrage-doctoresto]]", "[[2026-11-02-cahier-des-charges]]", "[[2026-11-02-maquette-ecrans-v6]]", "[[2026-11-09-process-operationnel]]", "[[2026-11-09-indicateurs-suivi]]", "[[2026-11-09-cout-geolocalisation]]", "[[2026-11-09-previsionnel-financier]]", "[[2026-11-09-cr-reunion]]", "[[2026-11-09-notes-granola-reunion]]", "[[2026-11-15-feuille-de-route-ia]]", "[[2026-11-01-pannes-rational]]", "[[2026-11-02-pistes-style]]", "[[2026-11-09-recap-nom-inpi]]", "[[marche-et-concurrence]]", "[[2026-11-20]]"]
@@ -11,6 +11,7 @@ summary: Compilation, structurée autour du process opérationnel de Lancelot am
 ---
 # Brief projet et PRD — appli DoctoResto (bêta avril 2027)
 
+> **2026-12-07 : le PRD rédigé est sur le Drive → [[2026-12-06-prd-tuyos]] (appli renommée Tuyos, applis natives, jalons) ; il prime sur ce brief là où ils divergent.**
 > Compilé le 2026-11-20 à partir du cerveau Doctoresto (sources du Drive « DOCTO RESTO » importées le même jour).
 > Chaque fait renvoie à sa source. **Statut des informations** : ✅ décidé · 🟡 proposé, non voté · ❓ ouvert · 💡 proposition de compilation (à valider par l'équipe).
 > **Références (décisions du 2026-11-21, Florian)** : la **discussion du 9/11** ([[2026-11-09-notes-granola-reunion]]) prime sur le process de Lancelot **sur les points où ils se contredisent** (paiement du client, reversement aux techniciens, commande des pièces, 2e passage, stock) ; le **process de Lancelot** ([[2026-11-09-process-operationnel]]) reste la référence pour tout le reste (qualification, dispatch par la plateforme, prix calculé par la plateforme, marge, responsabilités, clôture, SAV) et prime sur le CDC V1. Voir [[decisions]]. Le process ainsi amendé sert d'ossature au PRD (§2.3) ; le CDC V1 décrit les écrans, adaptés aux §2.4-2.5.
