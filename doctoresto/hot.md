@@ -14,12 +14,10 @@ Updated 2026-12-07 (veille : PRD Tuyos et 24 questions d'équipe déposés sur l
 - Stripe : confirmer la gratuité d'une empreinte annulée et l'activation des « charges et transferts séparés » ; faire valider TVA et DAC7 du modèle à marge par l'expert-comptable. → [[stack-technique]]
 - Nom : Tuyos retenu dans le PRD (vote d'équipe non tracé) ; vérifications INPI/TMview/domaine et e-Soleau avant le Sirha ; nom de société ; classes INPI. → [[2026-11-09-recap-nom-inpi]]
 - Validation terrain : aucun entretien restaurateur documenté ; questionnaire prêt.
-- Alicia : retour attendu sur un format hors capital.
-- Prochaine réunion : à définir.
 - Veille : précompte URSSAF par les plateformes au 2027-01-01 (avec DAC7 et TVA) ; attestations fluides : formation avant le 2027-03-12, régime 2008 non reconnu après le 2026-12-31. → [[2026-12-06]], [[2026-12-07]]
 
 ## Decisions this week
 - 2026-12-06 (PRD de Florian) : nom Tuyos ; applis natives, web app client et déclaration sans compte écartées ; jalons 18/01 et 28/02 ; estimation du dev mise de côté. → [[decisions]]
 - 2026-11-21 : process de Lancelot = référence produit ; la discussion du 9/11 prime là où ils se contredisent (paiement, reversement, pièces, stock) ; forfait de 129 € HT conservé pour le déplacement et la 1re heure. → [[decisions]]
 - 2026-11-21 : première piste de stack Expo + Convex (ou Supabase) + Stripe Connect. → [[stack-technique]]
-- Avant : pacte signé (13/11), société avant la bêta, pas de suivi en temps réel dans la bêta (CR du 9/11).
+- Avant : pacte signé (13/11), société avant la bêta (CR du 9/11).
