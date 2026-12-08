@@ -1,8 +1,8 @@
 # hot.md (rewritten daily by brain-daily, max 500 words)
-Updated 2026-12-07 (veille : PRD Tuyos et 24 questions d'équipe déposés sur le Drive le 2026-12-06).
+Updated 2026-12-08 (veille : nuanciers du logo Tuyos et Q25 déposés sur le Drive le 2026-12-07).
 
 ## Priorities
-- **L'appli s'appelle Tuyos (ex-DoctoResto)** depuis le PRD de Florian du 2026-12-06 : applis natives client et technicien, démo Sirha prête le 2027-01-18, dev terminé le 2027-02-28. **Réunion d'équipe à caler pour trancher Q1-Q24** (priorités : 3 marques de la bêta, taux horaire, tarifs contractuels, marge). → [[2026-12-06-prd-tuyos]], [[2026-12-06-questions-equipe]]
+- **L'appli s'appelle Tuyos (ex-DoctoResto)** depuis le PRD de Florian du 2026-12-06 : applis natives client et technicien, démo Sirha prête le 2027-01-18, dev terminé le 2027-02-28. **Réunion d'équipe à caler pour trancher Q1-Q25** (priorités : 3 marques de la bêta, taux horaire, tarifs contractuels, marge ; Q25 = pièce absente de la base de prix) **et choisir logo et couleurs** (nuanciers du 2026-12-07 : recos Urgence nuit puis Foudre totale, ≠ Gyrophare du PRD). → [[2026-12-06-prd-tuyos]], [[2026-12-06-questions-equipe]], [[2026-12-07-nuancier-tuyos]]
 - **Florian : chiffrer le temps et le coût de la bêta et faire une proposition**. Première piste de stack et estimation posées le 2026-11-21 ([[stack-technique]]) ; restent le chiffrage final et un rétroplanning. Aussi : déposer les recherches visuelles dans le Drive, envoyer les estimations de coûts à Jess. → [[app-beta]], [[brief-prd]]
 - Prévisionnel à valider en nov.-déc. (Jess) et à refaire sur le modèle à marge ; CA trimestriel sur un seul mois, nombre de clients différent entre sheet et diapos. → [[2026-11-09-previsionnel-financier]]
 - Sirha Lyon, 21-25 janvier 2027 : budget (~1 500 € pour une table avec les fabricants), qui avance les frais, e-Soleau avant le salon, au moins un visuel côté technicien. → [[sirha-2027]]
@@ -10,11 +10,11 @@ Updated 2026-12-07 (veille : PRD Tuyos et 24 questions d'équipe déposés sur l
 
 ## Open loops
 - **À présenter à l'équipe** : modèle produit du 2026-11-21 (process de Lancelot amendé par la discussion du 9/11) : empreinte CB, forfait de 129 € HT (déplacement + 1re heure) débité à l'arrivée, devis calculé par la plateforme et payé à sa validation, marge, pièces commandées par le bureau du technicien, relevé mensuel. CDC de Jess et prévisionnel à aligner. → [[2026-11-09-notes-granola-reunion]]
-- À fixer (Q1-Q24 du PRD) : taux horaire, tarifs contractuels, marge, retard de pièce, libération de l'empreinte. → [[2026-12-06-questions-equipe]]
+- À fixer (Q1-Q25 du PRD) : taux horaire, tarifs contractuels, marge, retard de pièce, libération de l'empreinte. → [[2026-12-06-questions-equipe]]
 - Stripe : confirmer la gratuité d'une empreinte annulée et l'activation des « charges et transferts séparés » ; faire valider TVA et DAC7 du modèle à marge par l'expert-comptable. → [[stack-technique]]
 - Nom : Tuyos retenu dans le PRD (vote d'équipe non tracé) ; vérifications INPI/TMview/domaine et e-Soleau avant le Sirha ; nom de société ; classes INPI. → [[2026-11-09-recap-nom-inpi]]
 - Validation terrain : aucun entretien restaurateur documenté ; questionnaire prêt.
-- Veille : précompte URSSAF par les plateformes au 2027-01-01 (avec DAC7 et TVA) ; attestations fluides : formation avant le 2027-03-12, régime 2008 non reconnu après le 2026-12-31. → [[2026-12-06]], [[2026-12-07]]
+- Veille : précompte URSSAF des plateformes au 2027-01-01 ; attestations fluides : formation avant le 2027-03-12, régime 2008 caduc après le 2026-12-31. → [[2026-12-06]], [[2026-12-07]]
 
 ## Decisions this week
 - 2026-12-06 (PRD de Florian) : nom Tuyos ; applis natives, web app client et déclaration sans compte écartées ; jalons 18/01 et 28/02 ; estimation du dev mise de côté. → [[decisions]]

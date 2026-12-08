@@ -3,15 +3,15 @@ title: Questions à trancher en équipe (PRD Tuyos)
 type: source
 status: active
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 review_by: 2026-12-21
 importance: 5
 drive_id: 1dYuX_vIJ4AQ0GfycfOzMAF9DATulirsjH30bB6JxdFM
-summary: 24 questions (Q1-Q24) préparées par Florian le 2026-12-06 pour la réunion d'équipe, chacune avec sa valeur par défaut ; tableau des décisions encore vide au 2026-12-07.
+summary: 25 questions (Q1-Q25, Q25 ajoutée le 2026-12-07) préparées par Florian pour la réunion d'équipe, chacune avec sa valeur par défaut ; tableau des décisions encore vide au 2026-12-08.
 ---
 # Questions à trancher en équipe (PRD Tuyos)
 Source : Google Drive, DEVELOPPEMENT/CAHIER DES CHARGES/CDC / Visuel, doc « Questions à trancher en équipe » (Florian, 2026-12-06). Lien : https://docs.google.com/document/d/1dYuX_vIJ4AQ0GfycfOzMAF9DATulirsjH30bB6JxdFM
-Importée le 2026-12-07. Accompagne [[2026-12-06-prd-tuyos]]. **Tableau « Décisions prises en réunion » vide** au 2026-12-07.
+Importée le 2026-12-07. Accompagne [[2026-12-06-prd-tuyos]]. **Tableau « Décisions prises en réunion » vide** au 2026-12-08 (lignes Q1 à Q25).
 
 Valeurs par défaut (toutes réglables sans développement) :
 - Q1 libération de l'empreinte sans technicien : 4 h le jour, lendemain 10 h la nuit.
@@ -28,5 +28,6 @@ Valeurs par défaut (toutes réglables sans développement) :
 - Q17 notation à 5 critères ; Q18 le technicien voit sa moyenne ; Q19 litiges arbitrés par un opérateur sous 72 h ouvrées.
 - Q20 Tuyos facture le restaurateur, l'entreprise facture Tuyos ; Q21 SMS de relais ; Q22 pas de portail gérant séparé.
 - Q23 mesure d'avril à juin 2027 ; Q24 recrutement des 30 techniciens : qui, et à partir de quand.
+- **Q25 (ajoutée le 2026-12-07) pièce absente de la base de prix** : par défaut un opérateur chiffre la pièce depuis le back-office avant l'envoi du devis, le technicien attend sur place ; options : prix saisi par le technicien (devis immédiat mais marge non maîtrisée, risque d'abus) ou interdiction tant que la pièce n'est pas au catalogue. Conséquence : il faut un opérateur joignable aux heures d'intervention (lien avec Q14 et l'associé opérateur de mars-avril). PRD aligné (§ devis, renvoi [ÉQUIPE Q25]).
 - Autres points : qui fait la démo Sirha (dates 21-23 ou 21-25 janvier à reconfirmer), quel associé opère le back-office en mars-avril, vérifications du nom Tuyos et e-Soleau, validation en équipe des décisions de Florian du 2026-11-21.
 → [[app-beta]], [[brief-prd]], [[sirha-2027]]

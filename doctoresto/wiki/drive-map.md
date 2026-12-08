@@ -3,7 +3,7 @@ title: Carte du Drive DOCTO RESTO
 type: concept
 status: active
 created: 2026-11-20
-updated: 2026-12-07
+updated: 2026-12-08
 review_by: 2027-11-20
 importance: 3
 summary: Arborescence complète du Drive partagé « DOCTO RESTO » au 2026-11-20 (ids des dossiers, fichiers et fiche source de chacun) ; sert à la synchro quotidienne.
@@ -32,7 +32,7 @@ Racine : `11_hvdzAeXYDdBmMBmcilxuZyMmzlmKRg`. Lister un dossier avec `parentId =
     - CAFÉ `1zwy4M25OrOGtNW6Qo6WpTnZpFl9fg1iF` : MARZOCO `18ZkVpYKCPNIp9IOdHdkOC_x9iY1covQ5` : vide
     - ROBOT `1ZBhzfUA3FQVXjHP0lzf879TyMW8NHCQE` : ROBOTCOUPE `1Zp_D49PbEGp694ZRTBGsogarZB99qq-C` : vide
   - PANNES ARTISANTS `14Ww5H-jCmsDNaiuwG1XtzEsqX3kREqmK` : ELECTRICIENS `1YOWbtJh7OYmJNRdjso8-n-8pXs4WkyXB` (CABLES MANAGEMENT `1snFd48BJF3pEOYkm0l6gzMdT3uVbBO6r`, PRISE ARRACHÉE `1DH2JFRwr59DVo0nDUYquBfQhPlaZYdad`, REMPLACEMENT D'UNE AMPOULE `18WNpvoNy_dk9UyfkF4ZdGraWa3BavQZ9`), BRICOLEURS `1Mcco-55-XOZCRsWOI0PukaSYrgf8oL7w`, MAÇONS `19Jldg2_GWOi53hWROKq7aBmhwBug7yLz`, PEINTRES `1O2rONxSWVorDJ1YGgkGQ_TOkRJVyID-E`, PLOMBIERS `1WRJaf4jR41Q44UB1NTqGQ2OY1NATnWo5` : tous vides
-  - VISUELS APP `1_jU_QSU-zGVf1w3XV_dCxFZ_DQAPNIid` : maquette v6 → [[2026-11-02-maquette-ecrans-v6]] · couleur design marque.jpeg et doc « visuel app » → [[2026-11-02-pistes-style]]
+  - VISUELS APP `1_jU_QSU-zGVf1w3XV_dCxFZ_DQAPNIid` : maquette v6 → [[2026-11-02-maquette-ecrans-v6]] · couleur design marque.jpeg et doc « visuel app » → [[2026-11-02-pistes-style]] · Unknown.jpeg et Unknown-1.jpeg (nuanciers du logo Tuyos, 2026-12-07) → [[2026-12-07-nuancier-tuyos]]
   - Questionnaire `1rAt4nun7G759pzS_DoKbd3Y_WJsLgqM4` → [[2026-10-22-questionnaire-restaurateurs]]
 - **CLIENTS** `1j5gAVbq17Mnra1ESAfDT0E_JsmIkiyUN` : CLIENTS CHR `1qdAIIK8M7Pv-PoeGx6xN4r4rBG-vN0H9`, TEKOS `1zp5bZ_EpBqnTB5z9tMbM9jAbcI_-TZ6z` : vides
 - **COMPTABILITÉ** `1n1Ip6wtt3cChXnnvMA0KMv497KuuKV36` : PREVISIONNEL `1dBdoYav6jXq3nnjMHsjfxqsm9ON_zeFV` → [[2026-11-09-previsionnel-financier]]

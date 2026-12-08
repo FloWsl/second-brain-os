@@ -3,7 +3,7 @@ title: Marché et concurrence
 type: concept
 status: active
 created: 2026-11-20
-updated: 2026-12-07
+updated: 2026-12-08
 review_by: 2027-11-20
 importance: 4
 sources: ["[[2026-10-13-cadrage-doctoresto]]", "[[2026-10-26-odj-reunion]]", "[[2026-11-15-feuille-de-route-ia]]"]
@@ -41,3 +41,4 @@ Ajoutés par la veille quotidienne (`wiki/veille/`) quand un fait durable appara
 - 2026-12-06 : précompte URSSAF des cotisations des micro-entrepreneurs par les plateformes obligatoire au 2027-01-01 (Service-public, [[2026-12-06]]).
 - 2026-12-06 : formation fluides frigorigènes obligatoire pour les opérateurs avant le 2027-03-12, attestations limitées à 7 ans (DREAL, [[2026-12-06]]).
 - 2026-12-07 : attestations fluides selon les arrêtés de 2008 non reconnues après le 2026-12-31 ; celles délivrées après le 2024-03-12 valables jusqu'au 2029-03-12 (Ineris, CAPEB, [[2026-12-07]]).
+- 2026-12-08 : défaillances hébergement-restauration +9,8 % sur un an à fin octobre 2026, 9 995 sur 12 mois (+35,5 % vs avant Covid) (Banque de France via Vinetur, [[2026-12-08]]).
