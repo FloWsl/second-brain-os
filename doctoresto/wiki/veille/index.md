@@ -1,4 +1,4 @@
-# wiki/veille/ index (generated 2026-12-11, 4 notes)
+# wiki/veille/ index (generated 2026-12-12, 4 notes)
 
 ## active
 - [[2026-12-08]] (updated 2026-12-08, imp ?): Deux nuanciers du logo Tuyos (cœur brisé + éclair) déposés sur le Drive le 2026-12-07 - recos Urgence nuit puis Foudre totale (violet, corail, jaune), loin de la piste Gyrophare du PRD ; Q25 ajoutée aux questions d'équipe (pièce absente de la base de prix).

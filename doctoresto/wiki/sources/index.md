@@ -1,4 +1,4 @@
-# wiki/sources/ index (generated 2026-12-11, 23 notes)
+# wiki/sources/ index (generated 2026-12-12, 23 notes)
 
 ## active
 - [[2026-11-02-pistes-style]] (updated 2026-12-08, imp 3): 6 pistes de couleurs et typographies (Atelier, Signal, Fournil, Nocturne, Express, Gyrophare), toutes avec « Four en panne ? On arrive. » et un forfait de 80 € ; le doc « visuel app » renvoie au prototype de Léa sur claude.ai.

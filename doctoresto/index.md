@@ -1,4 +1,4 @@
-# ./ index (generated 2026-12-11, 2 notes)
+# ./ index (generated 2026-12-12, 2 notes)
 
 ## active
 - [[decisions]] (updated 2026-12-07, imp ?): Dated decisions with their reason, newest first.

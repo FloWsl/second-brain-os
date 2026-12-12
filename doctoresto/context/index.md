@@ -1,4 +1,4 @@
-# context/ index (generated 2026-12-11, 5 notes)
+# context/ index (generated 2026-12-12, 5 notes)
 
 ## active
 - [[icp]] (updated 2026-11-22, imp 4): Deux faces - professionnels CHR en panne (restaurants, boulangeries, hôtels, traiteurs ; urgence et one shot) et techniciens (techniciens de marque formés par les fabricants, artisans indépendants) payés avant l'intervention.
